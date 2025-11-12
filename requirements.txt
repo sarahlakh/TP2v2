@@ -1,0 +1,27 @@
+# TP MLOps - Requirements
+# Turbofan Anomaly Detection Project
+
+# Deep Learning
+torch
+torchvision
+
+# Data Science
+numpy
+pandas
+scikit-learn
+
+# MLOps Tools
+mlflow
+dvc
+
+# Visualization
+matplotlib
+seaborn
+
+# Utilities
+tqdm
+requests
+
+# Jupyter Notebooks
+jupyter
+ipywidgets
